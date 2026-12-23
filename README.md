@@ -55,19 +55,20 @@ I enjoy building projects, solving DSA problems, and continuously learning new t
 
 ## 🚀 Featured Projects
 
-### 🚕 Cab Booking System
+### 🚕 AI Resume Analyzer & Interview Preparation Platform
 
-A full-stack real-time cab booking application.
+A full-stack AI-powered application that analyzes resumes, generates personalized interview reports, and helps candidates prepare for job opportunities.
 
-**Tech:** React, Node.js, Express, MongoDB, JWT, Socket.IO
+**Tech**: React, Node.js, Express.js, MongoDB, JWT, Puppeteer, AI APIs
 
-* User and driver authentication
-* Real-time communication
-* Cab booking workflow
-* REST APIs
-* Secure authentication and authorization
+* Resume upload and PDF parsing.
+* AI-powered resume analysis and interview report generation.
+* Secure user authentication and authorization using JWT.
+* RESTful APIs for managing interview reports.
+* Dynamic PDF resume generation using Puppeteer.
+* Protected routes and secure backend operations.
 
-🔗 [View Repository](https://github.com/ShriyanshJaiswal01/Cab-booking)
+🔗 [View Repository](https://github.com/ShriyanshJaiswal01/resume-report)
 
 ---
 
